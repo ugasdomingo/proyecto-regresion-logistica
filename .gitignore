@@ -1,3 +1,14 @@
 __pycache__
 .env
 .learn
+
+# Carpetas de datos y modelos - no se suben a git
+data/raw/*
+data/processed/*
+models/*
+*.csv
+*.pkl
+
+# Archivos de sistema
+.DS_Store
+*.pyc
